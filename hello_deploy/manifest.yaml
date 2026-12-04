@@ -1,0 +1,8 @@
+name: Hello Deploy
+identifier: hello_deploy
+version: 1.0.0
+requires_engine: 1
+category: module_category_productivity
+description: A module for trying out repository builds on Fullfinity Deploy.
+dependencies:
+- core
